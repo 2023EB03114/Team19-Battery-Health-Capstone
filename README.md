@@ -7,6 +7,11 @@ Team: **Axiom AI (Team ID 19)**
 This Revision-2 package supersedes the Phase-3 Revision-1 submission. It adds the official TRI/Matr.io multi-rate laboratory dataset and updates the code, report, graphs, models, tests, provenance, and verification counts consistently.
 
 ## Start here
+## Authors
+
+- Dhruv Purohit
+- Himanshu Kadia ([ORCID](https://orcid.org/0009-0004-5237-8256))
+- Nitin Kumar
 
 1. Open `Report/Team19_Phase3_Implementation_Validation_Final.pdf`.
 2. Read `VALIDATION_SUMMARY.md` for the main results and evidence boundary.
