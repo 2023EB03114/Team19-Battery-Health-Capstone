@@ -47,3 +47,12 @@ This Revision-2 package supersedes the Phase-3 Revision-1 submission. It adds th
 CSGB is a controlled synthetic continuity benchmark. NASA PCoE, CALCE, and TRI are real public laboratory datasets. TRI expands the evidence to 94 aged 4.84 Ah Panasonic 21700 cells characterized across C/80 to 2C, but it is controlled constant-current laboratory data rather than field UPS/inverter telemetry. The Oxford native-MAT adapter remains fixture-tested without a quantitative Oxford claim.
 
 The raw public archives are not redistributed. Compact derived cycle summaries, quality metadata, official URLs, hashes, and preparation code are included so the validation pipeline runs offline and the source preparation can be independently reproduced.
+
+## Research Archive – Zenodo
+
+The revised Capstone thesis, research documentation, implementation
+files and supporting evidence are available on Zenodo.
+
+- [Latest Capstone Research Archive](https://zenodo.org/records/25155184)
+- [Previous Research Archive](https://zenodo.org/records/24792465)
+- [Public Battery Health Dashboard](https://team19-battery-dashboard.vercel.app/)
